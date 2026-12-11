@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>ApplyPilot AI</title>
+    <link rel="stylesheet" href="popup.css">
+  </head>
+  <body>
+    <main>
+      <header>
+        <div class="brand-mark" aria-hidden="true">A</div>
+        <div><h1>ApplyPilot</h1><p class="subtitle">Your application, reviewed by you.</p></div>
+      </header>
+      <section id="profile-status" class="notice" aria-live="polite"></section>
+      <button id="scan" class="primary">Scan this page</button>
+      <p class="hint">We only read the active tab after you click Scan.</p>
+      <section id="review" hidden>
+        <div class="section-heading"><h2>Review suggestions</h2><span id="count"></span></div>
+        <div id="fields" class="fields"></div>
+        <button id="fill" class="primary" disabled>Fill selected fields</button>
+      </section>
+      <p id="message" class="message" aria-live="polite"></p>
+      <footer><button id="edit-profile" class="text-button">Edit saved profile</button><span>ApplyPilot AI · 0.1.0</span></footer>
+    </main>
+    <script src="popup.js"></script>
+  </body>
+</html>

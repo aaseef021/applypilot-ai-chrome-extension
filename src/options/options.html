@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>ApplyPilot AI · Profile</title>
+    <link rel="stylesheet" href="options.css">
+  </head>
+  <body>
+    <main>
+      <header><div class="brand-mark" aria-hidden="true">A</div><div><p class="eyebrow">APPLYPILOT AI</p><h1>Your saved profile</h1><p class="intro">These details stay in this browser. Choose which fields to fill each time you scan a page.</p></div></header>
+      <form id="profile-form">
+        <div class="grid">
+          <label>First name<input name="firstName" autocomplete="given-name"></label>
+          <label>Last name<input name="lastName" autocomplete="family-name"></label>
+          <label>Email<input name="email" type="email" autocomplete="email"></label>
+          <label>Phone<input name="phone" type="tel" autocomplete="tel"></label>
+          <label>City or location<input name="location" autocomplete="address-level2"></label>
+          <label>LinkedIn URL<input name="linkedin" type="url" placeholder="https://linkedin.com/in/…"></label>
+        </div>
+        <div class="actions"><button class="primary" type="submit">Save profile</button><button class="danger" id="clear" type="button">Clear saved profile</button></div>
+        <p id="status" role="status" aria-live="polite"></p>
+      </form>
+      <aside><strong>Privacy by default</strong><p>ApplyPilot stores these values in Chrome's local extension storage. It scans a page only after you click the extension and choose “Scan this page.” It does not submit applications.</p></aside>
+    </main>
+    <script src="options.js"></script>
+  </body>
+</html>
